@@ -22,6 +22,14 @@ const [productos, setProductos] = useState([
         cantidad: 0
     }
 ])
+const aumentar = (id) => {
+    setProductos(productos.map(producto =>
+        producto.id === id
+            ? { ...producto, cantidad: producto.cantidad + 1 }
+            : producto
+    ));
+};
+
 const inicio = () =>{
   return(
   <View style={styles.contenedor}>
