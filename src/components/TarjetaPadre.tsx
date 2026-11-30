@@ -12,7 +12,9 @@ function TarjetaPadre (){
 
 const styles = StyleSheet.create({
     contenedor: {
-        flex: 1, 
+        //flex: 1, 
+        backgroundColor: "#662222",
+        borderRadius: 6,
         justifyContent: "center",
         alignItems: "center"
 

@@ -1,10 +1,13 @@
 import { View, StyleSheet, Text } from "react-native";
-
+import TarjetaPadre from "@/components/TarjetaPadre"
 const inicio = () =>{
   return(
   <View style={styles.contenedor}>
     <Text style={styles.titulo} >
-      App Sena</Text>
+      App Sena
+      </Text>
+
+      <TarjetaPadre></TarjetaPadre>
   </View>)
 }
 
