@@ -1,11 +1,13 @@
 import { View, Text, StyleSheet } from "react-native";
-
-function TarjetaPadre (){
+import Boton from "./Boton"
+export default function TarjetaPadre (){
     return (
         <View style = {styles.contenedor}>
             <Text style = {styles.titulo}>Nombre producto</Text>
             <Text style = {styles.valores}>Valor unitario</Text>
             <Text style = {styles.valores}>Valor total</Text>
+            <Boton></Boton>
+            <Boton></Boton>
         </View>
     )
 }
@@ -13,7 +15,7 @@ function TarjetaPadre (){
 const styles = StyleSheet.create({
     contenedor: {
         //flex: 1, 
-        backgroundColor: "#662222",
+        backgroundColor: "#968d8d",
         borderRadius: 6,
         justifyContent: "center",
         alignItems: "center"
