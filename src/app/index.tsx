@@ -30,6 +30,14 @@ const aumentar = (id) => {
     ));
 };
 
+const disminuir = (id) => {
+    setProductos(productos.map(producto =>
+        producto.id === id && producto.cantidad > 0
+            ? { ...producto, cantidad: producto.cantidad - 1 }
+            : producto
+    ));
+};
+
 const inicio = () =>{
   return(
   <View style={styles.contenedor}>
