@@ -1,5 +1,27 @@
 import { View, StyleSheet, Text } from "react-native";
 import TarjetaPadre from "@/components/TarjetaPadre"
+import { useState } from "react";
+
+const [productos, setProductos] = useState([
+  {
+        id: 1,
+        nombre: "Teclado",
+        precio: 50000,
+        cantidad: 0
+    },
+    {
+        id: 2,
+        nombre: "Mouse",
+        precio: 30000,
+        cantidad: 0
+    },
+    {
+        id: 3,
+        nombre: "Monitor",
+        precio: 450000,
+        cantidad: 0
+    }
+])
 const inicio = () =>{
   return(
   <View style={styles.contenedor}>
