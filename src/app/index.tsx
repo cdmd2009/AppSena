@@ -38,6 +38,12 @@ const disminuir = (id) => {
     ));
 };
 
+const total = productos.reduce(
+    (acumulado, producto) =>
+        acumulado + (producto.precio * producto.cantidad),
+    0
+);
+
 const inicio = () =>{
   return(
   <View style={styles.contenedor}>
